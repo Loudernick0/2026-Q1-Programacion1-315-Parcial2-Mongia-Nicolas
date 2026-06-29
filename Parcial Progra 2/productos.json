@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "nombre": "Leche Entera",
+        "categoria": "Lacteos",
+        "precio": 1850,
+        "stock": 25
+    },
+    {
+        "id": 2,
+        "nombre": "Arroz Largo Fino",
+        "categoria": "Almacen",
+        "precio": 2400,
+        "stock": 18
+    },
+    {
+        "id": 3,
+        "nombre": "Gaseosa Cola 2.25L",
+        "categoria": "Bebidas",
+        "precio": 3200,
+        "stock": 12
+    },
+    {
+        "id": 5,
+        "nombre": "Algodon",
+        "categoria": "Farmacia",
+        "precio": 2000,
+        "stock": 3
+    },
+    {
+        "id": 8,
+        "nombre": "lechuga",
+        "categoria": "Verduleria",
+        "precio": 1000,
+        "stock": 2
+    }
+]
